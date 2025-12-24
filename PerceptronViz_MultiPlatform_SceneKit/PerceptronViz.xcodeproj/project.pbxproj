@@ -1,0 +1,428 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 71;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		570D2BF52EFB8FD300B56018 /* WeightState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 570D2BF32EFB8FD300B56018 /* WeightState.swift */; };
+		570D2BF62EFB8FD300B56018 /* PerceptronCore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 570D2BF12EFB8FD300B56018 /* PerceptronCore.swift */; };
+		570D2BF72EFB8FD300B56018 /* TrainerModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 570D2BF22EFB8FD300B56018 /* TrainerModel.swift */; };
+		570D2C052EFB900500B56018 /* Perceptron3DSceneKitView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 570D2BFC2EFB900500B56018 /* Perceptron3DSceneKitView.swift */; };
+		570D2C062EFB900500B56018 /* ControlPanelView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 570D2BF82EFB900500B56018 /* ControlPanelView.swift */; };
+		570D2C072EFB900500B56018 /* VisualizationHostView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 570D2C022EFB900500B56018 /* VisualizationHostView.swift */; };
+		570D2C082EFB900500B56018 /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 570D2BFA2EFB900500B56018 /* RootView.swift */; };
+		570D2C092EFB900500B56018 /* Perceptron2DView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 570D2BFF2EFB900500B56018 /* Perceptron2DView.swift */; };
+		570D2C0A2EFB900500B56018 /* PerceptronSceneController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 570D2BFD2EFB900500B56018 /* PerceptronSceneController.swift */; };
+		570D2C0B2EFB900500B56018 /* Plot2D.swift in Sources */ = {isa = PBXBuildFile; fileRef = 570D2C002EFB900500B56018 /* Plot2D.swift */; };
+		570D2C0E2EFB906100B56018 /* PerceptronCoreTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 570D2C0C2EFB906100B56018 /* PerceptronCoreTests.swift */; };
+		570D2C102EFC556400B56018 /* Plot2DCanvas.swift in Sources */ = {isa = PBXBuildFile; fileRef = 570D2C0F2EFC556400B56018 /* Plot2DCanvas.swift */; };
+		7BAFA24030995EDF1CD7109B /* PerceptronVizApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 549933A3F7644855F9B474B6 /* PerceptronVizApp.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		575EB50B030533AED288175B /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 46F86FAA6BBF9AC94A7E4595 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 6439CF22188FA14BBD363342;
+			remoteInfo = PerceptronViz;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		13CE9A6819AD5B20AA06C438 /* PerceptronVizTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; path = PerceptronVizTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		549933A3F7644855F9B474B6 /* PerceptronVizApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PerceptronVizApp.swift; sourceTree = "<group>"; };
+		570D2BF12EFB8FD300B56018 /* PerceptronCore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PerceptronCore.swift; sourceTree = "<group>"; };
+		570D2BF22EFB8FD300B56018 /* TrainerModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrainerModel.swift; sourceTree = "<group>"; };
+		570D2BF32EFB8FD300B56018 /* WeightState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WeightState.swift; sourceTree = "<group>"; };
+		570D2BF82EFB900500B56018 /* ControlPanelView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ControlPanelView.swift; sourceTree = "<group>"; };
+		570D2BFA2EFB900500B56018 /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
+		570D2BFC2EFB900500B56018 /* Perceptron3DSceneKitView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Perceptron3DSceneKitView.swift; sourceTree = "<group>"; };
+		570D2BFD2EFB900500B56018 /* PerceptronSceneController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PerceptronSceneController.swift; sourceTree = "<group>"; };
+		570D2BFF2EFB900500B56018 /* Perceptron2DView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Perceptron2DView.swift; sourceTree = "<group>"; };
+		570D2C002EFB900500B56018 /* Plot2D.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Plot2D.swift; sourceTree = "<group>"; };
+		570D2C022EFB900500B56018 /* VisualizationHostView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VisualizationHostView.swift; sourceTree = "<group>"; };
+		570D2C0C2EFB906100B56018 /* PerceptronCoreTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PerceptronCoreTests.swift; sourceTree = "<group>"; };
+		570D2C0F2EFC556400B56018 /* Plot2DCanvas.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Plot2DCanvas.swift; sourceTree = "<group>"; };
+		7BCCADA3021C07D12E775CB5 /* PerceptronViz.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; path = PerceptronViz.app; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		29B2D46AA747A59804D46E1F /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		175C932161BEBF3B8BB1F58C /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		570D2BF42EFB8FD300B56018 /* Model */ = {
+			isa = PBXGroup;
+			children = (
+				570D2BF12EFB8FD300B56018 /* PerceptronCore.swift */,
+				570D2BF22EFB8FD300B56018 /* TrainerModel.swift */,
+				570D2BF32EFB8FD300B56018 /* WeightState.swift */,
+			);
+			path = Model;
+			sourceTree = "<group>";
+		};
+		570D2BF92EFB900500B56018 /* Controls */ = {
+			isa = PBXGroup;
+			children = (
+				570D2BF82EFB900500B56018 /* ControlPanelView.swift */,
+			);
+			path = Controls;
+			sourceTree = "<group>";
+		};
+		570D2BFB2EFB900500B56018 /* Root */ = {
+			isa = PBXGroup;
+			children = (
+				570D2BFA2EFB900500B56018 /* RootView.swift */,
+			);
+			path = Root;
+			sourceTree = "<group>";
+		};
+		570D2BFE2EFB900500B56018 /* ThreeD */ = {
+			isa = PBXGroup;
+			children = (
+				570D2BFC2EFB900500B56018 /* Perceptron3DSceneKitView.swift */,
+				570D2BFD2EFB900500B56018 /* PerceptronSceneController.swift */,
+			);
+			path = ThreeD;
+			sourceTree = "<group>";
+		};
+		570D2C012EFB900500B56018 /* TwoD */ = {
+			isa = PBXGroup;
+			children = (
+				570D2C0F2EFC556400B56018 /* Plot2DCanvas.swift */,
+				570D2BFF2EFB900500B56018 /* Perceptron2DView.swift */,
+				570D2C002EFB900500B56018 /* Plot2D.swift */,
+			);
+			path = TwoD;
+			sourceTree = "<group>";
+		};
+		570D2C032EFB900500B56018 /* Visualization */ = {
+			isa = PBXGroup;
+			children = (
+				570D2BFE2EFB900500B56018 /* ThreeD */,
+				570D2C012EFB900500B56018 /* TwoD */,
+				570D2C022EFB900500B56018 /* VisualizationHostView.swift */,
+			);
+			path = Visualization;
+			sourceTree = "<group>";
+		};
+		570D2C042EFB900500B56018 /* Features */ = {
+			isa = PBXGroup;
+			children = (
+				570D2BF92EFB900500B56018 /* Controls */,
+				570D2BFB2EFB900500B56018 /* Root */,
+				570D2C032EFB900500B56018 /* Visualization */,
+			);
+			path = Features;
+			sourceTree = "<group>";
+		};
+		570D2C0D2EFB906100B56018 /* PerceptronVizTests */ = {
+			isa = PBXGroup;
+			children = (
+				570D2C0C2EFB906100B56018 /* PerceptronCoreTests.swift */,
+			);
+			path = PerceptronVizTests;
+			sourceTree = "<group>";
+		};
+		5928955287B8089ED2177128 = {
+			isa = PBXGroup;
+			children = (
+				570D2C0D2EFB906100B56018 /* PerceptronVizTests */,
+				D685C104AFFBCF83C7CB0FB6 /* PerceptronViz */,
+				175C932161BEBF3B8BB1F58C /* Frameworks */,
+				BF7A2D27A78D590BDEF15AF2 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		BF7A2D27A78D590BDEF15AF2 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				7BCCADA3021C07D12E775CB5 /* PerceptronViz.app */,
+				13CE9A6819AD5B20AA06C438 /* PerceptronVizTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		D685C104AFFBCF83C7CB0FB6 /* PerceptronViz */ = {
+			isa = PBXGroup;
+			children = (
+				570D2C042EFB900500B56018 /* Features */,
+				570D2BF42EFB8FD300B56018 /* Model */,
+				549933A3F7644855F9B474B6 /* PerceptronVizApp.swift */,
+			);
+			path = PerceptronViz;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		384AED6A9A6E51F8FA09FB01 /* PerceptronVizTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B7E2A6BFE3C39E5F4F60AB8F /* Build configuration list for PBXNativeTarget "PerceptronVizTests" */;
+			buildPhases = (
+				71AFA7AE312CEA64B8800D83 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				B579C52C3898D42FF6F44E8E /* PBXTargetDependency */,
+			);
+			name = PerceptronVizTests;
+			productName = PerceptronVizTests;
+			productReference = 13CE9A6819AD5B20AA06C438 /* PerceptronVizTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		6439CF22188FA14BBD363342 /* PerceptronViz */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = CD616C6EFB25E4F57A09FEDE /* Build configuration list for PBXNativeTarget "PerceptronViz" */;
+			buildPhases = (
+				869AA75568406BC6181D282D /* Sources */,
+				29B2D46AA747A59804D46E1F /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = PerceptronViz;
+			productName = PerceptronViz;
+			productReference = 7BCCADA3021C07D12E775CB5 /* PerceptronViz.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		46F86FAA6BBF9AC94A7E4595 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastUpgradeCheck = 2600;
+				TargetAttributes = {
+					384AED6A9A6E51F8FA09FB01 = {
+						CreatedOnToolsVersion = 26.0;
+						TestTargetID = 6439CF22188FA14BBD363342;
+					};
+					6439CF22188FA14BBD363342 = {
+						CreatedOnToolsVersion = 26.0;
+					};
+				};
+			};
+			buildConfigurationList = 4623F89214148A3820E2F59A /* Build configuration list for PBXProject "PerceptronViz" */;
+			compatibilityVersion = "Xcode 16.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 5928955287B8089ED2177128;
+			productRefGroup = BF7A2D27A78D590BDEF15AF2 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				6439CF22188FA14BBD363342 /* PerceptronViz */,
+				384AED6A9A6E51F8FA09FB01 /* PerceptronVizTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		71AFA7AE312CEA64B8800D83 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				570D2C0E2EFB906100B56018 /* PerceptronCoreTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		869AA75568406BC6181D282D /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7BAFA24030995EDF1CD7109B /* PerceptronVizApp.swift in Sources */,
+				570D2BF52EFB8FD300B56018 /* WeightState.swift in Sources */,
+				570D2C052EFB900500B56018 /* Perceptron3DSceneKitView.swift in Sources */,
+				570D2C062EFB900500B56018 /* ControlPanelView.swift in Sources */,
+				570D2C102EFC556400B56018 /* Plot2DCanvas.swift in Sources */,
+				570D2C072EFB900500B56018 /* VisualizationHostView.swift in Sources */,
+				570D2C082EFB900500B56018 /* RootView.swift in Sources */,
+				570D2C092EFB900500B56018 /* Perceptron2DView.swift in Sources */,
+				570D2C0A2EFB900500B56018 /* PerceptronSceneController.swift in Sources */,
+				570D2C0B2EFB900500B56018 /* Plot2D.swift in Sources */,
+				570D2BF62EFB8FD300B56018 /* PerceptronCore.swift in Sources */,
+				570D2BF72EFB8FD300B56018 /* TrainerModel.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		B579C52C3898D42FF6F44E8E /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 6439CF22188FA14BBD363342 /* PerceptronViz */;
+			targetProxy = 575EB50B030533AED288175B /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		0B861AF66ECE710E9705AE9F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				MACOSX_DEPLOYMENT_TARGET = 26.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.PerceptronVizTests;
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx xros xrsimulator";
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 6.2;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/PerceptronViz.app/PerceptronViz";
+				XROS_DEPLOYMENT_TARGET = 26.0;
+			};
+			name = Release;
+		};
+		0F9FC8EE2C99E07A9753399D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				MACOSX_DEPLOYMENT_TARGET = 15.6;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.PerceptronViz;
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx xros xrsimulator";
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 6.2;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				XROS_DEPLOYMENT_TARGET = 26.0;
+			};
+			name = Debug;
+		};
+		1483FA26082F598A11F242FF /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				MACOSX_DEPLOYMENT_TARGET = 15.6;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.PerceptronViz;
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx xros xrsimulator";
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 6.2;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				XROS_DEPLOYMENT_TARGET = 26.0;
+			};
+			name = Release;
+		};
+		74552497E519648B383D6A90 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				MACOSX_DEPLOYMENT_TARGET = 26.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.PerceptronVizTests;
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx xros xrsimulator";
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 6.2;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/PerceptronViz.app/PerceptronViz";
+				XROS_DEPLOYMENT_TARGET = 26.0;
+			};
+			name = Debug;
+		};
+		7BF40F069D95C38DE60AA602 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = PerceptronViz;
+				MARKETING_VERSION = 1.0;
+				ONLY_ACTIVE_ARCH = NO;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 6.2;
+			};
+			name = Release;
+		};
+		EC86DC4F4B4C60C3EC031655 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = PerceptronViz;
+				MARKETING_VERSION = 1.0;
+				ONLY_ACTIVE_ARCH = YES;
+				"OTHER_SWIFT_FLAGS[arch=*]" = "";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 6.2;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		4623F89214148A3820E2F59A /* Build configuration list for PBXProject "PerceptronViz" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				EC86DC4F4B4C60C3EC031655 /* Debug */,
+				7BF40F069D95C38DE60AA602 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		B7E2A6BFE3C39E5F4F60AB8F /* Build configuration list for PBXNativeTarget "PerceptronVizTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				74552497E519648B383D6A90 /* Debug */,
+				0B861AF66ECE710E9705AE9F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		CD616C6EFB25E4F57A09FEDE /* Build configuration list for PBXNativeTarget "PerceptronViz" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				0F9FC8EE2C99E07A9753399D /* Debug */,
+				1483FA26082F598A11F242FF /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 46F86FAA6BBF9AC94A7E4595 /* Project object */;
+}
